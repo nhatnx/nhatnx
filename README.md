@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 -->
 # 👋 Hi, I'm Nhat Nguyen (NxN)
 
-💻 **Senior Frontend Engineer | ReactJS | React Native | TypeScript | Full-Stack Developer**
+💻 **Full-Stack Developer (18+ years) | AI-assisted development | ReactJS | React Native | TypeScript**
 
 I'm a passionate software engineer with 20+ years in software development and 7+ years specializing in **ReactJS** and the modern JavaScript ecosystem.  
 I love building **scalable, performant, and maintainable applications** — from enterprise web platforms to mobile apps — and leading teams to deliver clean, elegant code.
@@ -28,7 +28,7 @@ I love building **scalable, performant, and maintainable applications** — from
 - ☁️ **DevOps & Cloud:** CI/CD (Jenkins, GitHub Actions), AWS, Sentry  
 - 🧪 **Testing & Quality:** Jest, Mocha/Chai, Selenium  
 - 🔐 **Performance & Security:** XSS/CSRF prevention, code profiling, accessibility  
-- 🤖 **AI Tools:** GitHub Copilot, ChatGPT for productivity & code reviews  
+- 🤖 **AI Tools:** Claude Code, GitHub Copilot, ChatGPT for productivity & code reviews  
 
 ---
 
@@ -59,7 +59,9 @@ I love building **scalable, performant, and maintainable applications** — from
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
+![Claude Code](https://img.shields.io/badge/Claude_Code-555?logo=claude&style=for-the-badge)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-111?logo=githubcopilot&style=for-the-badge)
 
 ---
 
